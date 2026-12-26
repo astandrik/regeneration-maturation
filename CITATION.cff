@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Cite this software for the calculations. Cite the accompanying manuscript separately for the scientific analysis."
+type: software
+title: "Regeneration and maturation in Platynereis"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "1.0.0"
+repository-code: "https://github.com/astandrik/regeneration-maturation"
+license: MIT
+keywords:
+  - Platynereis dumerilii
+  - lifespan
+  - maturation
+  - regeneration
+  - restricted mean time
+  - partial identification
+  - interval observation
+  - Lean
+references:
+  - type: article
+    title: "Repeated regeneration prolongs the juvenile stage and extends lifespan in the annelid Platynereis dumerilii"
+    authors:
+      - family-names: Ribeiro
+        given-names: Rannyele P.
+      - family-names: Hong
+        given-names: Kaitlyn
+      - family-names: Krawczynski
+        given-names: Alina
+      - family-names: Stemmler
+        given-names: Faith
+      - family-names: Özpolat
+        given-names: B. Duygu
+    year: 2026
+    journal: bioRxiv
+    doi: "10.64898/2026.11.16.767108"

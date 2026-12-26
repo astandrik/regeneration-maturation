@@ -1,0 +1,48 @@
+\subpage{After exact dates are revealed}\label{sec:balance}
+
+Theorem~\ref{th:center} selects suitable underlying ages. What could
+we still say after receiving a real set of exact ages for one event?
+Let $x=(S_H-S_C)/16$ be the observed mature-day difference and
+$e_D$ the difference, H minus C, in mean death registration delays.
+Define $e_M$ similarly for maturation. Then
+\[
+ \Delta P=x-e_D+e_M,\qquad
+ e_D\in(-V_C/16,V_H/16),\quad e_M\in(-U_C/16,U_H/16).
+\]
+All interior values occur. In each arm take a common fraction of
+each visit interval as the delay. The fraction can be zero and must
+be less than one.
+
+\begin{proposition}[All revelations with bounded imbalance]\label{prop:all}
+Let $0\le\eta<3$ days and $r\ge0$. Consider the following guarantee
+over the entire reference family at three pixels. For every HE-04
+table and \emph{every} compatible vector of exact death ages with
+$|e_D|\le\eta$, one can vary maturation ages to obtain all values
+of $\Delta P$ in $[-r,r]$. This guarantee holds if and only if
+$r+\eta<25/16$. For the analogous guarantee with maturation ages
+given and $|e_M|\le\eta$, the criterion is $r+\eta<20/16$. The
+unrevealed event has no delay restriction beyond its visit windows.
+\end{proposition}
+\begin{proof}
+For fixed deaths the two distances from zero to the endpoints at
+$e_D=0$, taken with signs, are $U_C/16-x$ and $x+U_H/16$.
+The worst delay imbalance reduces each by $\eta$ in its adverse
+direction. Both extremes $\pm\eta$ are possible since every visit
+gap is at least three days. Over all reference tables the two
+minima are $(112-74)/16=38/16$ and $(116-91)/16=25/16$.
+For fixed maturation the distances are $V_H/16-x$ and $x+V_C/16$.
+The minima are $(58-22)/16=36/16$ and $(56-36)/16=20/16$.
+These follow from Table~\ref{tab:all} and the reference ranges of
+$S$, $[58,91]$ in C and $[56,74]$ in H. All extrema are attained. The remaining contrast interval
+is open, making each bound strict.
+\end{proof}
+
+A mean delay imbalance below a quarter of a day for the disclosed
+event thus leaves both $-1$ and $+1$ feasible, whichever event is
+disclosed. On the separate reviewer reading the sharp limits for
+$r+\eta$ are $19/16$ for disclosed deaths and $13/16$ for disclosed
+maturations. The second already falls below one day. In the widened
+three-pixel model, even for equal mean delays in the disclosed
+event, some tables have upper endpoints of $-6/16$ for fixed
+deaths or $-12/16$ for fixed maturations. Whenever $e_D=e_M$,
+even at a nonzero value, $\Delta P=x$.

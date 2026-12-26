@@ -1,0 +1,46 @@
+\subpage{Sharp linear and fractional endpoints}\label{sec:sharp}
+First tighten each finite integer range $[L_i,R_i]$.
+For $x_v-x_u\le c$, lower $R_v$ to at most $R_u+c$ and raise $L_u$
+to at least $L_v-c$. Repeat until stable or an interval is empty.
+Every update preserves the feasible set and changes an integer.
+At stability both limit vectors satisfy all the inequalities.
+
+\begin{proposition}[Endpoint certificates]\label{prop:cut}
+A maximum of any integer linear score on a nonempty system of
+count constraints in Theorem~\ref{th:network} has a certificate
+consisting of an integral history, a cut, and a flow equal to the
+cut capacity. An affine shift converts this capacity to the score. A ratio of affine scores with positive
+denominator throughout can be certified by linear scores at its
+claimed endpoints.
+\end{proposition}
+\begin{proof}
+Make a vertex $[x_i\ge k]$ for $L_i<k\le R_i$. A selected vertex
+requires each lower one for that coordinate. Each difference
+constraint requires
+\[
+ [x_v\ge k]\ \Longrightarrow\ [x_u\ge k-c].
+\]
+Levels at or below the lower bound hold automatically. Tightening has
+excluded impossible implications. The sets closed under all arrows
+give exactly the feasible integer vectors. For an objective with
+coefficients $w_i$, start at the score of $L$ and give each threshold
+of $i$ weight $w_i$.
+
+Connect a source to positive weights and negative weights to a sink
+with capacities equal to their absolute values. Required arrows have
+capacity one more than the total positive weight. A minimum cut
+therefore breaks none of them. Subtract its capacity from the total
+positive weight to obtain the largest increase in score. An equal
+flow certifies that no smaller cut exists~\cite{picard,hoch,h02}.
+
+For $\rho=\Delta J/\Delta T$ and candidate $p/q$ with $q>0$,
+minimize $q\Delta J-p\Delta T$ for a lower endpoint or maximize it for
+an upper endpoint. A zero optimum certifies the inequality and
+attainment. The two arms separate, using opposite prices and their own
+sample sizes. Replacing the trial ratio by the ratio of the optimizing
+histories moves strictly toward the endpoint after the first step,
+unless the residual is zero. There are only finitely many integer
+histories~\cite{dink}.
+\end{proof}
+The construction expands the finite ranges. We claim no strongly
+polynomial running time for this implementation.

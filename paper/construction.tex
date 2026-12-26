@@ -1,0 +1,34 @@
+\subpage{Opposite answers for all 32 animals}\label{sec:switch}
+Table~\ref{tab:paired} gives a single possible set of recorded ages
+for HE-04. Each column is nondecreasing. For every pair $(b,d)$ in
+the table, $a$ and $c$ are the Tuesday or Friday immediately preceding
+$b$ and $d$, respectively. Date subtraction uses the reported birth
+date, 29 January 2025. These records satisfy the reference and alternative marker limits
+and all four HE-04 medians.
+
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Control} & \multicolumn{2}{c}{Highlander}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Rank & Mature & Death & Mature & Death\\
+\midrule
+\rows{checkedpairs}
+\bottomrule
+\end{tabular*}
+\caption{Constructed visit records, in days. Rank within each arm
+indexes one possible alignment of dates. Equal row numbers across arms
+do not connect individual animals.}\label{tab:paired}
+\end{table}
+
+The recorded gap sums are 62 and 62. Both observed contrasts
+equal $1556/16=97.25$ days. Condition~\eqref{eq:width} holds in
+every row with $p=4.5$ and $q=6.5$. For each row take the midpoint
+of each interval in the proof of Theorem~\ref{th:fixed}. With the
+death age fixed, subtract $p$ or $q$ to get the maturation ages.
+With the maturation age fixed, add $p$ or $q$ instead. All chosen
+underlying ages lie strictly inside the visit windows.
+
+For example H rank 10 allows the same death at 422.75 with
+maturation at 418.25 or 416.25. Holding maturation at 418.25
+instead allows death at 422.75 or 424.75.

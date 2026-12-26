@@ -1,0 +1,43 @@
+\subpage{A common history for both reversals}\label{sec:center}
+
+A stronger requirement is to start at one history of all exact
+events and be free to alter \emph{either} set of dates. For one
+HE-04 table let $D_*$ and $M_*$ be the H minus C differences in
+mean actual death and maturation ages. Then $\Delta P=D_*-M_*$.
+The range of $D_*$ is $I_D=(l_D,u_D)$ with
+\[
+ l_D=\bar c_H-\bar d_C,\qquad u_D=\bar d_H-\bar c_C .
+\]
+For $I_M=(l_M,u_M)$ replace $(c,d)$ by $(a,b)$. Put
+$W_j=u_j-l_j$ for $j=D,M$. Both extremes are excluded because
+each uses open left endpoints in one arm. All interior values are
+attainable. Move one arm a fraction $t$ of the way from left to
+right and the other a fraction $1-t$, with $0<t<1$. Death and
+maturation may be varied independently since $b_i\le c_i$.
+
+\begin{theorem}[Reversal about one underlying history]\label{th:center}
+Fix a paired table as above and $r\ge0$. There exists a history
+with $\Delta P=0$ from which varying only the death dates can
+realize every $\Delta P\in[-r,r]$, and varying only maturation dates
+can do the same, if and only if
+\begin{equation}\label{eq:center}
+ 2r<\min\{W_D,W_M,u_D-l_M,u_M-l_D\}.
+\end{equation}
+If only a suitable set of death times must be held fixed, the
+criterion is $r<\min\{W_M/2,u_D-l_M,u_M-l_D\}$. With only maturation
+times fixed replace $W_M$ by $W_D$.
+\end{theorem}
+\begin{proof}
+At the common history $D_*=M_*=z$. To move either contrast through
+the required range we need
+\[
+ z\in(l_D+r,u_D-r)\cap(l_M+r,u_M-r).
+\]
+Every such $z$ can be lifted to a common vector of individual dates
+by the interpolation above. Leaving one whole vector unchanged then
+works for each requested difference. Strict comparison of both lower
+endpoints with both upper endpoints gives \eqref{eq:center}.
+When only death times must be fixed, leave $I_D$ untrimmed and
+intersect it with $(l_M+r,u_M-r)$. Interchanging the roles proves
+the final assertion.
+\end{proof}

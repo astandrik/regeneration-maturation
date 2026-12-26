@@ -1,0 +1,57 @@
+\page{What the figures release}\label{sec:reading}
+We used version 1 of the Ribeiro et al. preprint~\cite{rib}. On
+p.~50 the panel titles are clearer than some letters in the
+caption. The survival curves are Fig.~1D/H and the maturation
+curves Fig.~1F/J. The daily state plots in Fig.~S1 on p.~57 also
+appear in the separate supplement. Decoded RGB values match.
+
+\begin{table}[ht]\tabled
+\begin{tabular}{@{}p{.22\linewidth}p{.715\linewidth}@{}}
+\toprule
+Evidence & What we use\\
+\midrule
+Methods\newline Lines 1095--1108 & Known deaths form the denominator for
+daily states. The two time-to-event analyses drop unknown dates
+separately. Medians use recorded ages.\\
+S1B/C and E/F & We read the pale region as alive without recorded
+maturation, the middle as dead before maturity and the dark region
+as having ever matured.\\
+Linkage assumption & We interpret entry to the dark region as
+occurring on the recorded maturation date. For the linked model
+only, all dated maturations belong to the known-death cohort.\\
+\bottomrule
+\end{tabular}
+\caption{The first row is reported. The next two require
+interpretation. All counts at age $s$ include events dated $s$.}
+\label{tab:meaning}
+\end{table}
+
+The dark area in HE-04 persists when survival reaches zero.
+It cannot be current occupancy. If each dark entry uses the same
+field and eligibility as the corresponding maturation curve, its
+dates are a subset of that list. Equal counts would then imply
+equality. Counts alone cannot exclude substitutions, retrospective
+coding or missing landmark ages. In HE-02 the 28 sexed controls
+in Fig.~S1A cannot supply all 29 maturations. Fig.~1G uses only
+26 controls and 14 H animals.
+
+\topic{Day conventions}
+We use elapsed days from birth. An event on day $s$ changes status
+for $[s,s+1)$. Age 181 is the lower age bound, allowing the day of
+entry itself for a missing history. In specific missed-stage
+examples we put maturation no earlier than 182, the first whole
+day after entry. We cannot tell which missing-date conventions
+were used beyond what is stated in Table~\ref{tab:meaning}.
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+H minus C at day 700 & HE-02 & HE-04\\
+\midrule
+\rows{medrows}
+\bottomrule
+\end{tabular*}
+\caption{Reference with all panels linked and all medians.
+Attainable bounds in days per worm and percent. Different rows may
+require different histories. Intermediate values on the integer
+grid need not all occur.}\label{tab:bounds}
+\end{table}

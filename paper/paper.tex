@@ -1,0 +1,124 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[paperwidth=7.75in,paperheight=10.8in,textwidth=5.5in,top=.91in,bottom=.89in,headheight=16pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,fancyhdr,microtype}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{12384B}
+\definecolor{sea}{HTML}{007467}
+\definecolor{slate}{HTML}{526D7C}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={How much of the lifespan gain in regenerating worms came before recorded maturation?},
+ pdfauthor={Anton Standrik},
+ pdfsubject={Sharp bounds on time in life stages of Platynereis dumerilii}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}Lifespan and maturation in regenerating worms}
+\fancyhead[R]{\small\sffamily\color{slate}Preprint}
+\fancyfoot[C]{\small\sffamily\color{slate}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\topic}[1]{\par\medskip\noindent{\sffamily\bfseries\color{sea}#1}\par\nobreak\smallskip\noindent\ignorespaces}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\newcommand{\subpage}[1]{\clearpage\subsection{#1}}
+\newcommand{\pd}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\mat}{\mathrm{M}}
+\newcommand{\ext}{\mathrm{X}}
+\newcommand{\tabled}{\centering\small\renewcommand{\arraystretch}{1.16}\setlength{\tabcolsep}{5pt}}
+\newcommand{\worm}{\textit{Platynereis dumerilii}}
+\newcommand{\pp}{\mathop{\rm prev}}
+\newcommand{\rd}{\mathrm{r}}
+\newcommand{\ac}{\mathrm{a}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\supr}{\mathrm{sup}}
+\newcommand{\tl}{\mathrm{T}}
+\renewenvironment{abstract}{\topic{Abstract}}{\par}
+\linespread{1.08}
+\setlength{\parindent}{1.08em}
+\setlength{\parskip}{1.85pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\intextsep}{9pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\emergencystretch}{1.8em}
+\clubpenalty=9000 \widowpenalty=9000
+\raggedbottom
+\makeatletter
+\newcommand{\rows}[1]{\@@input #1.tex }
+\makeatother
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\bfseries\color{sea}LIFE HISTORY \quad / \quad SURVIVAL ANALYSIS}
+\hfill {\small\sffamily\color{slate}26 December 2026}\par
+\vspace{11pt}
+\noindent{\sffamily\bfseries\fontsize{21}{25}\selectfont\color{ink}\raggedright
+How much of the lifespan gain\\in regenerating worms came before\\recorded maturation?\par}
+\medskip
+\noindent{\sffamily\color{slate}Mean days per worm with a known death date in {\rmfamily\worm}}\par
+\medskip
+\noindent{\bfseries Anton Standrik}\hfill
+{\small\href{https://orcid.org/0009-0004-3091-4951}{ORCID 0009-0004-3091-4951}}\par
+\medskip\hrule
+\begin{abstract}
+Repeatedly regenerating marine worms lived longer and matured
+later than their uncut siblings in two experiments reported by
+Ribeiro and colleagues. How much of the difference in mean
+lifespan accrued before the recorded maturation date?
+
+We analyze the published figures for two separate families of
+74 and 32 worms with known death dates. Animals that died immature
+contribute zero days after maturation. We allow intervals for each
+ordered age and require every early death to have the same date
+in the survival and daily state curves. At day 700, using those
+curves alone and a three-pixel reading allowance, at least 96\%
+and 91\% of the respective differences accrued before recorded
+maturation. A second reading of the images gives similar bounds.
+A weaker two-curve calculation allows the second share to fall to
+about 55\% when the age intervals are widened, reports can lag by
+four days and one animal per arm can be missing.
+
+In the first family, six features of the curves force at least
+one control interval of 21 days or more from recorded maturation
+to recorded death. This interval warrants checking the definitions
+and dates. In the second family, even a fully paired schedule of
+hypothetical twice-weekly observations can admit opposite signs
+of the mean difference after maturation.
+
+The data constrain where time accrued in these samples. They do not
+identify slower aging or the time lived after spawning.
+\end{abstract}
+\topic{Keywords}
+Restricted mean time in state, regeneration, partial identification,
+interval observation, maturation.
+\par\smallskip\noindent{\small\color{slate}AI-assisted research and writing.
+Verification and disclosure on p.~\pageref{sec:disclosure}.}
+\input{records}
+\input{main}
+\input{proof_short}
+\input{horizon}
+\input{calendar}
+\input{allcases}
+\input{two_summary}
+\input{interpretation}
+\appendix
+\input{optical}
+\input{pixel}
+\input{vertical}
+\input{rankproof}
+\input{potentials}
+\input{optimization}
+\input{lock}
+\input{occult}
+\input{clock}
+\input{construction}
+\input{universal}
+\input{center}
+\input{balance}
+\input{ledger}
+\input{context}
+\input{verification}
+\input{bibliography}
+\end{document}

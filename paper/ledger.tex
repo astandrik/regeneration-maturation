@@ -1,0 +1,47 @@
+\subpage{Counting and testing visit tables}\label{sec:ledger}
+For each HE-04 arm restrict every death rank to a Tuesday or
+Friday in its band. Intersect the two maturation bands and the
+juvenile exit band at each rank, since every animal matured.
+Use the same grid. A strictly ordered matching exists exactly when
+the sorted lists meet the strict condition (Lemma~\ref{lem:rank}).
+Any such pairing leaves $S,U,V$ unchanged, since each preceding
+visit is a function of one recorded age.
+
+\topic{Counting without naming animals}
+Start with one empty prefix. Extend a prefix ending in $(b,d)$ by
+every allowed pair $(b',d')$ at the next rank with $b\le b'$,
+$d\le d'$ and $b'<d'$. At rank nine enforce both empirical medians
+using $b+b'$ and $d+d'$. Sum predecessor counts at each new pair.
+Each sorted list pair, including its ties, has one path.
+
+For an additive score keep an extremum and predecessor per pair
+and direction. Later extensions depend on that pair alone. For
+example, the minimum of $u_D-l_M$ across tables is
+\[
+ \{\min_H(S+U)-\max_C(S-V)\}/16.
+\]
+Exchange H and C for the other cross-term. Width minima are sums
+of arm minima divided by 16. Taking the smallest of these separate
+minima suffices. Joint attainment of all extrema is unnecessary.
+
+\topic{Checking the quantifier order}
+If one scalar $z$ must serve every reference table, intersect all
+$I_D,I_M$ before trimming. Optimizing the sums of $a,b,c,d$ gives
+$(95,1581/16)$ and hence $r<61/32$. In the widened family the
+greatest lower endpoint $389/4$ exceeds the least upper endpoint
+$97$. No common scalar exists even at zero radius.
+
+Testing all 21 pairs of distinct recurring weekdays on the
+reference HE-04 bands with the reported birth date and medians
+leaves only Tuesday and Friday feasible in both arms. This checks
+compatibility conditional on a two-weekday rule. It does not
+identify the actual inspection process.
+
+\topic{When a uniform guarantee fails}
+For four and five horizontal pixels on the reference axes, the
+limits on $r$ fall to $23/32$ and $9/32$. The intersection of
+all four calibration rules first permits both arms at six pixels.
+One such table allows all worms to switch between four and six
+days. Another forces an underlying mean gap above seven days
+in C and below seven in H. Existential and universal statements
+differ even for the same bands.

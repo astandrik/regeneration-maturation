@@ -1,0 +1,88 @@
+\subpage{From pixels to rank intervals}\label{sec:pixel}
+The primary table was frozen in a previous analysis of this same
+source. We verified its reconstruction from the public PDFs before
+running a new optimization. The two procedures are not statistically
+independent. Fig.~1 and S1 in the main PDF contain native rasters
+of $2048\times1387$ and $2048\times1479$ pixels. We use zero-based
+horizontal positions. The Supplementary Fig.~S1 raster is also in the
+separate supplement.
+
+\topic{Primary reading}
+A vertical step at the midpoint of the $i$th decline gives an age
+estimate $a_i$ for the $i$th event. Multiple events may occupy the
+same step. The state plots instead use the midpoint between the last
+unchanged column and the first sustained new color on a horizontal
+slice. This half-column convention matters in Appendix~\ref{sec:lock}. Let $s_i$ be the day-per-pixel scale
+and $\epsilon$ the horizontal tolerance. The ordinary interval is
+\[
+ [\lceil a_i-1-\epsilon s_i\rceil,
+   \lfloor a_i+1+\epsilon s_i\rfloor]\cap[181,700].
+\]
+We add two pixels to $\epsilon$ for entries marked first, thin or edge.
+An edge entry has upper endpoint 700. A covered first step receives
+the entire range. The reference file stores days rounded to seven
+decimals and scales to eleven. We optimize exactly for these inputs.
+The allowance of three pixels is a convention, not a calibrated error
+probability.
+
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Panel & Pixel to day & Panel & Pixel to day\\
+\midrule
+1D & $133.5,447\mapsto200,600$ & S1B & $807.1,1354.1\mapsto150,450$\\
+1F & $1147,1453\mapsto200,600$ & S1C & $1553,1993\mapsto200,600$\\
+1H & $233.5,368.5\mapsto300,400$ & S1E & $807,1298.75\mapsto150,400$\\
+1J & $1133.5,1386.5\mapsto200,400$ & S1F & $1578.5,1902\mapsto200,400$\\
+\bottomrule
+\end{tabular*}
+\caption{Primary linear calibrations. Each pair of pixel positions
+maps to the corresponding pair of ages.}\label{tab:axes}
+\end{table}
+
+There are 106 death ranks, 106 juvenile exit ranks and two sets of
+77 maturation ranks. The first control ranks in 1H and 1J are
+obscured. The last control exit in S1B is at the edge.
+The full numerical input is \texttt{inputs/reference.csv}.
+
+\subpage{Reading uncertainty}\label{sec:axes}
+
+The 300, 400 and 500 labels in Fig.~1H occur near $x=233.5$,
+368.5 and 513.5 pixels. The two spans differ by ten pixels.
+The last tick lies beyond the drawn baseline. The reference uses
+the two interior ticks. The outside-tick line alone is incompatible
+with the reported H medians at three pixels. A piecewise line
+through all three ticks is another possible calibration.
+
+\topic{Two additional readings}
+A second automated procedure finds printed ticks, follows colored
+steps and fits horizontal color changes on several rows of S1.
+It drops the first rank in every main panel. Early versions misread
+thin states. After inspecting disagreements we revised the algorithm.
+All 358 visible remeasurements were then within 1.5 pixels of the
+reference positions. The two programs can still share errors.
+
+The \emph{new reading} in Table~\ref{tab:levels} is separate. An
+AI reviewer read the visible strokes of Fig.~1 from the PDFs before
+seeing the coordinate files and used color thresholds for S1.
+Control death rank 10 in HE-04, for example, was placed at
+$x=214.5$ instead of 212.5. The new window begins at age 283 and
+excludes 282. H maturation rank 2 at $x=1192.5$ instead of 1193.5
+permits the additional Tuesday/Friday age 244. The count of
+compatible visit lists changes substantially.
+
+\topic{What the widened bands contain}
+Take the smallest lower and largest upper endpoint for each series
+and rank across the reference, outside-tick, piecewise and second
+automated readings. Apply the joint constraints only afterwards.
+The resulting set permits mixtures of calibrations. It need not
+contain the new reviewer's separate reading. At three pixels among
+the four component readings only the reference gives a strict
+HE-04 H visit table with the medians.
+
+Horizontal tolerances alone do not protect against a different
+vertical slice. For HE-02 control exit rank 28 a two-row upward
+shift in the independent S1 reading moves the boundary from about
+1100 to 1090 pixels. This would make the exit earlier and preserves
+the particular counting argument if the other five inequalities
+stay valid. Larger classification changes require fresh checks.

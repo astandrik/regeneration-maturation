@@ -1,0 +1,43 @@
+\page{The 21-day interval in the first family}\label{sec:short}
+Consider the recorded ages in HE-02. Denote the $i$th juvenile
+exit by $J_{(i)}$, the $i$th death by $D_{(i)}$ and the $i$th
+entry into recorded maturity by $M_{(i)}$. Ranks refer to their
+own series. Table~\ref{tab:six} uses only all-cause deaths and the
+daily state boundaries. All three readings in Table~\ref{tab:levels}
+give the same six intervals.
+
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrl@{}}
+\toprule
+Arm & Source & Rank & Possible days\\
+\midrule
+\rows{sixrows}
+\bottomrule
+\end{tabular*}
+\caption{Six reference intervals at three pixels. The last two
+rows are needed only for the comparison at one year.}
+\label{tab:six}
+\end{table}
+
+\topic{A counting proof}
+At least 28 controls had exited the juvenile state by 313.
+At most 27 had died before 328. At least one of those 28 exits
+therefore belongs to a worm alive until at least day 328. That
+exit cannot be an early death. It was a maturation by 313. With
+$M_{(21)}\le307$ and $M_{(22)}\ge327$, this worm must have matured
+by day 307. Its recorded interval is at least $328-307=21$ days.
+This reasoning never assigns the two rank-28 events to one animal.
+
+The bound is sharp. The software gives a compatible control history
+in which no recorded interval exceeds 21 days, even with all
+panels and medians. An assumed shorter cap on every control
+would make this reading inconsistent.
+
+\topic{Consequence at one year}
+At the illustrative cutoff of 365 days at most one H worm has
+matured, for at most one day. Thus
+$\Delta P_{365}\le1/36-21/38=-359/684$ days.
+If each correctly classified event was recorded up to four days
+late, the same control contributes at least 17 days and H at most
+five in total. The upper bound becomes $5/36-17/38=-211/684$.
+The signal hinges on the interpretation of the recorded interval.

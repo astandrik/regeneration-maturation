@@ -1,0 +1,53 @@
+\subpage{What if a whole mature phase went unseen?}\label{sec:hidden}
+
+A misclassified death presents a different problem. In HE-02 suppose
+up to $k$ of the 20 H animals classified as dying immature had an
+unobserved maturation at age 182 or later, with at most $L$ mature
+days. Here $0\le k\le20$ and $0\le L\le518$ are integers.
+Within each candidate history keep its death dates unchanged. Use the four linked bands at
+three pixels on the reported integer dates, without medians, other
+delays or omissions. Hidden events do not enter the published
+maturation lists. We minimize the day-700 margin
+$\Delta(2J-T)$. A negative value is equivalent to a share below
+half since $\Delta T$ stays positive. Allowing hidden events in C
+would not lower this worst case, since they decrease the C score.
+
+\begin{proposition}[Missed transitions]\label{prop:hidden}
+For fixed apparent early death ages $e_i$ in H, the greatest transfer
+of pre-maturation days to mature time is
+\[
+ \sum_{\text{latest } k}\min\{L,(e_i-182)_+\}
+ =\sum_{s=182}^{181+L}\min\{k,\#\{i:e_i>s\}\}.
+\]
+\end{proposition}
+\begin{proof}
+For a selected death, choose the earliest permissible maturation.
+Its contribution increases weakly with the death age, so the same
+$k$ latest deaths suffice at every level. Count the contributed days
+by levels. For joint optimization put an integer variable $g_s$
+between zero and $k$ with $g_s-Z_s\le20$, where $-Z_s$ counts apparent
+early deaths by day $s$. Subtract $2\sum_s g_s$ from the reported H
+score sum. Minimization saturates each upper bound, giving exactly
+the displayed transfer within Appendix~\ref{sec:network}'s model.
+\end{proof}
+
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$k$ & Margin, $L=4$ & Margin, $L=518$ & First $L$ below half\\
+\midrule
+\rows{hiddenrows}
+\bottomrule
+\end{tabular*}
+\caption{Worst margins in days per worm. Eight hidden phases suffice
+only if durations up to at least 261 days are permitted. Even 20
+four-day phases leave a positive margin. No such phase is inferred.}
+\label{tab:hidden}
+\end{table}
+At age 365 without delays and with medians, six hidden phases
+of four days in H permit $(1+24)/36>26/38$ on the reference
+reading. Five cannot reverse the sign. A single additional H animal
+can do so with 25 mature days by that age, but not with 24,
+since the H denominator then becomes 37. These are separate
+models. Four complete days cannot fit strictly between visits
+four days apart.

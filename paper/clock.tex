@@ -1,0 +1,51 @@
+\page{What if one event time were known exactly?}\label{sec:one}
+
+The source mentions Tuesday and Friday checks in its husbandry
+description~\cite[lines 786--787]{rib}. For HE-04 consider a
+hypothetical complete sequence of such visits. Each maturation is
+detected in a living animal at its first eligible visit, each death
+at a strictly later visit, also the first eligible one. There are
+no missed events. Only in this analysis do we let actual time vary
+continuously within the visit intervals.
+
+A reported maturation at $b$ puts the actual event in $(a,b]$,
+where $a$ is the preceding visit. Death recorded at $d$ puts the
+actual death in $(c,d]$ with $b\le c$. We assume no restrictions on
+where events fall inside these intervals.
+\begin{theorem}[Holding either event fixed]\label{th:fixed}
+Let $0\le p\le q$. Every duration $w\in[p,q]$ can be realized for
+the same exact death time, and in a separate construction every such
+duration can be realized for the same exact maturation time, if and
+only if
+\begin{equation}\label{eq:width}
+ c-b<p,\qquad q<d-a,\qquad q-p<\min(b-a,d-c).
+\end{equation}
+For a collection of paired visit records this condition is applied to
+each record. The fixed times may differ between animals.
+\end{theorem}
+
+\begin{proof}
+For a fixed death time $t$ we require $a<t-w\le b$ for every
+$w\in[p,q]$, and $c<t\le d$. The exact set of choices is
+\[
+ \big(\max(c,a+q),\ \min(d,b+p)\big].
+\]
+For a fixed maturation time $s$ we require $c<s+w\le d$ for all
+these $w$, and $a<s\le b$. Its set of choices is
+\[
+ \big(\max(a,c-p),\ \min(b,d-q)\big].
+\]
+Expanding the strict nonemptiness conditions of both intervals gives
+\eqref{eq:width}. Whenever both are nonempty one may choose interior
+points. For integer endpoints and durations, the right endpoints
+also give integer witnesses under the half-open convention.
+\end{proof}
+
+\topic{A falsification check in HE-02}
+HE-02 was born on Friday, 18 August 2023. Ages at Tuesday or Friday
+visits would be 4 or 0 modulo seven. Even allowing a common shift
+of the age origin cannot reconcile both arms. The odd C maturation
+median 291 requires residue 4, leaving $\{0,4\}$ or $\{4,1\}$ as
+the shifted residues. No pair in either set sums to $3$ modulo
+seven, as required by twice the H death median, 885. Thus the
+literal visit rule cannot describe all HE-02 dates.

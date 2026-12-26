@@ -1,0 +1,43 @@
+\page{A direct solution using two curves}\label{sec:two}
+
+Retain only the rank windows for recorded juvenile exit $u$ and
+death $v$, with $u\le v$. Their underlying ages $j\le t$ obey
+$0\le u-j\le p$ and $0\le v-t\le q$. All ages lie in $[e,H]$.
+Use nonempty arms, integer windows within $[e,H]$ and common
+nonnegative integer caps $p,q$ within an arm. Each exit list has
+as many entries as its death list. Replace observed lower
+bounds by running maxima and upper bounds by backwards running
+minima within each list. Write $[a,b],[c,d]$ for the resulting
+windows at a given rank. Require $a\le d$ and nonempty windows.
+
+\begin{theorem}[One solution for every share threshold]\label{th:two}
+Put $f=\max(e,a-p)$ and $g=\min(b,d)$. For the score $j-r t$
+at any $0\le r\le1$, use the following four ages $(u,v,j,t)$
+at each rank.
+\begin{align*}
+ \text{Minimum}\quad &(a,d,f,d),\\
+ \text{Maximum}\quad &(g,\max(g,c),g,\max(g,c-q)).
+\end{align*}
+Summing each construction attains the arm extremum for all these
+$r$ simultaneously. The least possible death ages are attained by
+$(a,\max(a,c),f,\max(f,\max(a,c)-q))$.
+\end{theorem}
+\begin{proof}
+Ordering each of the four age lists separately preserves all
+uniform pairwise difference constraints by Lemma~\ref{lem:rank}.
+Each proposed vector is feasible and all four columns are
+nondecreasing. Necessarily $j\ge f,t\le d$, which proves the
+minimum. Also $j\le g$ and $t\ge\max(j,c-q)$.
+The function $j-r\max(j,c-q)$ is nondecreasing, proving the
+maximum. Finally $v\ge\max(a,c)$ and $t\ge f$ give the death bound.
+\end{proof}
+
+For up to $k$ missing histories per arm, append $k$ copies of
+$(j,t)=(e,H)$ to H and $k$ copies of $(H,H)$ to C. These are the
+two extreme scores on the entire triangle, so including all $k$
+is adverse. Use the minimum row for H and maximum for C. If the
+resulting ratio $r$ lies in $[0,1]$ and $\min\Delta T>0$, the
+minimum of $\Delta J-r\Delta T$ is zero. This proves and attains
+the lower share. For the separate denominator check append $k$
+deaths at $e$ to H and at $H$ to C and minimize H death dates
+while maximizing C death dates.

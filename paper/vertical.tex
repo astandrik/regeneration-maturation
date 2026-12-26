@@ -1,0 +1,39 @@
+\subpage{An additional test using the sex plots}\label{sec:markers}
+We checked a further restriction after seeing the results. In HE-04
+the two sex counts sum to the full size of each arm. Assume that
+the extreme visible colored points in Fig.~1I and S1D are the
+extreme death and maturation ages of these same animals. We use
+no jitter-based pairing and make no inference from the multiplicity
+of overlapping points. Table~\ref{tab:markers} gives the readings.
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Event & Arm & Rank & Visual $(x,y)$ & Centroid $y$\\
+\midrule
+\rows{landrows}
+\bottomrule
+\end{tabular*}
+\caption{Native pixel positions. Larger $y$ means a younger age.
+The second reading refines the indicated center using local pixel
+darkness. It is conditional on the initial visual selection.}
+\label{tab:markers}
+\end{table}
+
+The 200 and 600 day ticks have visual $y$ positions 1237 and 1055
+for death, 888.5 and 694 for maturation. The paired centroid
+readings are 1237.06 and 1054.79, and 888.41 and 693.86.
+Use a line through each pair and allow one day plus an additional
+0.5, 1, 1.5, 2 or 3 vertical pixels. Intersect these windows with
+the corresponding first and last rank intervals.
+
+The example in Table~\ref{tab:paired} uses the intersection of the
+reference and new horizontal readings and both vertical checks at
+0.5 pixels. In that stricter exercise 32 C and 12 H list pairs
+remain. Of these, 32 C and six H admit a 4.5 to 6.5 day switch
+on the displayed rank alignment. We selected the smallest common
+recorded gap sum among such pairs, breaking ties lexicographically.
+The earliest control pair must be $(219,226)$ here, with previous
+death visit 223. A four-day gap for every control would fail since
+this worm must have more than four days. These checks assess
+sensitivity to further information. The primary analysis does not
+require the point-visibility premise.

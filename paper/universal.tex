@@ -1,0 +1,45 @@
+\page{What holds for every compatible visit table?}\label{sec:all}
+
+The individual example is special. In Table~\ref{tab:paired}, change
+only H death rank 10 from 426 to 429. This still fits the reference
+bands and medians, but paired maturation at 419 now implies a
+duration above seven days. Even in the original row, an exact death
+at 425.5 would rule out a 4.5-day duration. We therefore distinguish
+a \emph{suitable} exact date from every possible exact date.
+
+\topic{A result for arm means}
+For one arm of 16 let $S=\sum_i(d_i-b_i)$, $U=\sum_i(b_i-a_i)$
+and $V=\sum_i(d_i-c_i)$. All pairings that respect the visit rule
+give the same three totals. Consider two requirements. First, one
+fixed vector of deaths permits every arm mean in $[p,q]$. Second,
+one fixed vector of maturations permits the same range in a separate
+construction. \emph{Both} requirements hold exactly when
+\[
+ S-V<16p,\qquad 16q<S+U,\qquad 16(q-p)<\min(U,V).
+\]
+Apply Theorem~\ref{th:fixed} to the sums of event times. Each
+attainable sum can be distributed over its constituent intervals by
+using the same fraction of each width. Because $b_i\le c_i$, this
+operation respects every within-worm order restriction. For the
+first requirement alone replace $\min(U,V)$ by $U$, and for the
+second alone by $V$.
+
+\begin{table}[ht]\tabled
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Bands & Arm & Lists & $\max(S-V)$ & $\min(S+U)$ & $\min U$ & $\min V$\\
+\midrule
+\rows{limitrows}
+\bottomrule
+\end{tabular*}
+\caption{Extrema of sums in days. The count is for sorted
+maturation and death list pairs in one arm. Widening takes the outer
+bounds of four readings at each rank (p.~\pageref{sec:axes}).}
+\label{tab:all}
+\end{table}
+
+Across \emph{all} reference lists in both arms the exact conditions
+are $p>2.25$, $q<7$ and $q-p<3.25$. Thus arm means of three and six
+days can be exchanged on every table. In the wider model the limits
+are $p>4$, $q<7$ and $q-p<49/16$. Means of 4.5 and 6.5 still work.
+The fixed ages can depend on the table and the chosen interval.

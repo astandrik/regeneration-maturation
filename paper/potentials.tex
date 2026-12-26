@@ -1,0 +1,97 @@
+\page{A count representation that preserves early deaths}\label{sec:network}
+Use an integer grid from entry $e$ to $H$. Here $e=181$ and $H=700$.
+All retained event ages lie on this grid by assumption. A count at $s$
+includes events that day. Extend each count by zero on the left and
+its final value on the right. Let $n$ animals have known death dates
+and let $m$ mature. On each clock define
+\begin{align*}
+ G_s&=\#\{\text{maturations by }s\},\\
+ B_s&=\#\{\text{deaths of maturers by }s\},\\
+ Z_s&=-\#\{\text{deaths before maturation by }s\}.
+\end{align*}
+$G,B,-Z$ are nondecreasing from zero to $m,m,n-m$.
+The observed counts of exits are
+\begin{equation}\label{eq:links}
+ U_s=G_s-Z_s,\qquad V_s=B_s-Z_s .
+\end{equation}
+$U$ counts exits from the juvenile stage by either route. $V$ counts
+deaths. We require $B_s\le G_s$, allowing ties.
+The number currently alive and mature is $G_s-B_s=U_s-V_s$.
+
+\begin{lemma}[One ordered alignment]\label{lem:rank}
+Let several event lists of equal size have cumulative counts $F_i$.
+For any collection of restrictions of the form $t_j\le t_i+d$,
+an alignment satisfying all restrictions exists exactly when
+\begin{equation}\label{eq:rank}
+ F_i(s)\le F_j(s+d)\quad\text{for every specified }(i,j,d)
+ \text{ and every integer }s .
+\end{equation}
+Matching all lists by rank then works. Offsets may be negative.
+\end{lemma}
+\begin{proof}
+Necessity follows because an event of type $i$ by $s$ entails its
+corresponding event of type $j$ by $s+d$. For sufficiency let $t_i(k)$
+be the $k$th event on list $i$. Substituting $s=t_i(k)$ ensures at least
+$k$ events on list $j$ by $t_i(k)+d$. Hence $t_j(k)\le t_i(k)+d$ for
+every rank. These ranks work simultaneously for every edge.
+\end{proof}
+
+Apply Lemma~\ref{lem:rank} within a class whose members share all
+the named events. It does not license attaching a maturation date to
+an early death. It cannot enforce named pairs or animal-specific lags.
+For instance, lists $(1,3)$ and $(2,4)$ permit an ordered match,
+but requiring onset 3 and death 2 in one animal would forbid it.
+
+\topic{Why the early deaths must be shared}
+Take two death ages $698,700$ and juvenile exit ages $697,699$.
+One animal matures at 697. The other dies immature. The two lists
+satisfy componentwise ordering, but the early death must occur at 699,
+which is absent from the death list. Thus an ordered pairing of the
+two marginals alone can admit a spurious history. The shared $Z$
+in \eqref{eq:links} excludes it.
+
+\subpage{Recorded events and underlying events}\label{sec:clocks}
+Suppose that every event is recorded with a delay between zero and $d$
+whole days. Keep the early-death class fixed across clocks. For each of
+the positive counts $F\in\{G,B,-Z\}$ impose
+\begin{equation}\label{eq:lag}
+ F^\rd_s\le F^\ac_s\le F^\rd_{s+d}.
+\end{equation}
+The superscripts denote recorded and actual time. Each clock
+respects event order. A minimum mature duration $g$ and an optional
+maximum $b$ can be imposed by
+\begin{equation}\label{eq:lag2}
+ B_s\le G_{s-g},\qquad G_s\le B_{s+b}.
+\end{equation}
+For example, $g=1$ excludes ties. The two clocks can have different
+gap requirements.
+
+\begin{theorem}[Linked count representation]\label{th:network}
+Consider integer rank windows for death, juvenile exit and
+maturation, including multiple panels of the same event list.
+The integer solutions of the count conditions in
+Section~\ref{sec:network}, the rank windows, \eqref{eq:lag}
+and \eqref{eq:lag2} are exactly the count profiles of admissible
+histories. Every condition can be expressed as $x_v-x_u\le c$ with
+integer $c$ and an anchored zero. Every arm sum of stage times at an integer cutoff in $[e,H]$
+is affine in these potentials.
+\end{theorem}
+\begin{proof}
+A window $[a_i,b_i]$ for rank $i$ on a list with count $F$ says
+$F(a_i-1)\le i-1$ and $F(b_i)\ge i$. Substitution from
+\eqref{eq:links} gives differences of two potentials. Signs in
+\eqref{eq:lag} for $-Z$ give $Z^\rd_{s+d}\le Z^\ac_s\le Z^\rd_s$.
+Necessity follows by counting actual histories.
+
+Conversely form the four lists of recorded and actual maturations
+and subsequent deaths from the increments of $G$ and $B$.
+Lemma~\ref{lem:rank} realizes all four on the same $m$ ranks.
+Separately align the two early-death lists from $-Z$ on $n-m$ ranks.
+Each early death supplies both exit dates in \eqref{eq:links} on
+its own clock. Merging the classes gives precisely the required
+counts. Empty classes cause no exception.
+
+Finally the sums of $J_h$ and $T_h$ are $nh-\sum_{s=e}^{h-1}U_s$
+and $nh-\sum_{s=e}^{h-1}V_s$. Their difference gives the remaining
+stage.
+\end{proof}
