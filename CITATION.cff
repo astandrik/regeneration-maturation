@@ -7,6 +7,7 @@ authors:
     given-names: Anton
     orcid: "https://orcid.org/0009-0004-3091-4951"
 version: "1.0.0"
+date-released: "2026-12-26"
 repository-code: "https://github.com/astandrik/regeneration-maturation"
 license: MIT
 keywords:
@@ -18,7 +19,17 @@ keywords:
   - partial identification
   - interval observation
   - Lean
+doi: "10.5281/zenodo.25659066"
 references:
+  - type: article
+    title: "How much of the lifespan gain in regenerating worms came before recorded maturation?"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/a9gg-n035"
+    url: "https://www.alphaxiv.org/abs/2612.regeneration-maturation"
   - type: article
     title: "Repeated regeneration prolongs the juvenile stage and extends lifespan in the annelid Platynereis dumerilii"
     authors:
